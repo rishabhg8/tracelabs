@@ -1,0 +1,6 @@
+{
+  "name": "TraceLab",
+  "description": "Test whether candidates can find and fix a broken AI agent",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
